@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify;
 
 /**
  * A doc comment's text, the line it starts on, and where it stands

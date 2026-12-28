@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests\data\ConditionalTypes;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests\data\ConditionalTypes;
 
 /** @return ($x is int ? non-empty-list<string> : list<string>) */
 function rows(int|string $x): array { return []; }

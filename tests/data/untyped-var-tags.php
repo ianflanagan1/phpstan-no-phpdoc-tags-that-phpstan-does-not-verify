@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests\data\UntypedVarTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests\data\UntypedVarTags;
 
 final class Untyped
 {

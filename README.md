@@ -1,18 +1,18 @@
-# phpstan-only-checked-phpdoc-tags
+# phpstan-no-phpdoc-tags-that-phpstan-does-not-verify
 
 A PHPStan rule that reports every PHPDoc tag except the ones PHPStan checks. PHPStan takes some tags as true without holding the code that makes the value to them, so a type it gives can be false; it doesn't read others at all. The rule is an allowlist, so a tag PHPStan adds in a later release is reported until the list names it.
 
 ## Installation
 
 ```sh
-composer require --dev ianflanagan1/phpstan-only-checked-phpdoc-tags
+composer require --dev ianflanagan1/phpstan-no-phpdoc-tags-that-phpstan-does-not-verify
 ```
 
 With [phpstan/extension-installer](https://github.com/phpstan/extension-installer) the rule is enabled automatically. Otherwise, include it in your `phpstan.neon`:
 
 ```neon
 includes:
-    - vendor/ianflanagan1/phpstan-only-checked-phpdoc-tags/rules.neon
+    - vendor/ianflanagan1/phpstan-no-phpdoc-tags-that-phpstan-does-not-verify/rules.neon
 ```
 
 Requires PHP 8.3+ and PHPStan 2.1+.
@@ -33,7 +33,7 @@ A closure or arrow function takes only the tags allowed anywhere: PHPStan reads 
 
 ## What it reports
 
-Each tag is reported on its own, on the comment's first line, with a tip that is the fix. Identifiers start `onlyCheckedPhpdocTags.`.
+Each tag is reported on its own, on the comment's first line, with a tip that is the fix. Identifiers start `noPhpdocTagsThatPhpstanDoesNotVerify.`.
 
 | Identifier | Reports | Fix |
 |---|---|---|

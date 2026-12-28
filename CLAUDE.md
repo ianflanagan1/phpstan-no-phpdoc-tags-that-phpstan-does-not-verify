@@ -1,4 +1,4 @@
-# phpstan-only-checked-phpdoc-tags
+# phpstan-no-phpdoc-tags-that-phpstan-does-not-verify
 
 A PHPStan rule, published as a Composer package, that reports every PHPDoc tag PHPStan takes as true without checking it (an allowlist: every tag but those PHPStan checks where the tag stands, and a few that only document), with a tip that names the fix.
 
@@ -21,6 +21,6 @@ Run each as `devbox run -- task <name>`:
 | `pre-commit` | Refuses unless everything is staged, then `fix`, `lint`, `analyze`, `test:unit`, then `git add -A`; the hook and `task agent:land` run it |
 | `check` | `fix:check`, `lint`, `analyze`, `test:all`; for CI |
 
-Parallel agent sessions each work in a slot of the agent worktree pool (`task agent:start`; see `~/projects/go/agent-worktrees/README.md`), configured by `.config/agent-worktrees.toml`. A slot is at `~/agent-worktrees/php/phpstan-rules/only-checked-phpdoc-tags/slot-NN`, so a path to anything outside the repository must not be relative.
+Parallel agent sessions each work in a slot of the agent worktree pool (`task agent:start`; see `~/projects/go/agent-worktrees/README.md`), configured by `.config/agent-worktrees.toml`. A slot is at `~/agent-worktrees/php/phpstan-rules/no-phpdoc-tags-that-phpstan-does-not-verify/slot-NN`, so a path to anything outside the repository must not be relative.
 
 @~/projects/go/agent-worktrees/AGENT.md

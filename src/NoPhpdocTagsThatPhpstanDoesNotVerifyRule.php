@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify;
 
 use Override;
 use PhpParser\Node;
@@ -23,7 +23,7 @@ use PHPStan\Rules\RuleErrorBuilder;
  *
  * @implements Rule<FileNode>
  */
-final readonly class OnlyCheckedPhpdocTagsRule implements Rule
+final readonly class NoPhpdocTagsThatPhpstanDoesNotVerifyRule implements Rule
 {
     public function __construct(
         private Lexer $lexer,

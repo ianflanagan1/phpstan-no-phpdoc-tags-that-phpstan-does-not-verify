@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests\data\MisplacedAndUnknownTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests\data\MisplacedAndUnknownTags;
 
 /**
  * @var int

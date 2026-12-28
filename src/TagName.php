@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify;
 
 /**
  * A tag's name, split into the tool its spelling names and the tag it spells

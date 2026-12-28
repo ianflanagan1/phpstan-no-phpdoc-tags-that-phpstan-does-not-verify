@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests\data\FunctionTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests\data\FunctionTags;
 
 /**
  * @template T

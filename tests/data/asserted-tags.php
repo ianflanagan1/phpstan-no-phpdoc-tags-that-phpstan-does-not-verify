@@ -1,6 +1,6 @@
 <?php
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests\data\AssertedTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests\data\AssertedTags;
 
 use InvalidArgumentException;
 

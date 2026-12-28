@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\Tests;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\Tests;
 
-use IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags\OnlyCheckedPhpdocTagsRule;
+use IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify\NoPhpdocTagsThatPhpstanDoesNotVerifyRule;
 use Override;
 use PHPStan\PhpDocParser\Lexer\Lexer;
 use PHPStan\PhpDocParser\Parser\PhpDocParser;
@@ -12,9 +12,9 @@ use PHPStan\Rules\Rule;
 use PHPStan\Testing\RuleTestCase;
 
 /**
- * @extends RuleTestCase<OnlyCheckedPhpdocTagsRule>
+ * @extends RuleTestCase<NoPhpdocTagsThatPhpstanDoesNotVerifyRule>
  */
-final class OnlyCheckedPhpdocTagsRuleTest extends RuleTestCase
+final class NoPhpdocTagsThatPhpstanDoesNotVerifyRuleTest extends RuleTestCase
 {
     private const string DOCUMENTATION_TAGS = '`@deprecated`, `@not-deprecated`, `@internal`, `@api`, `@no-named-arguments`, `@see`, `@link`, `@since` and `@todo`';
 
@@ -235,7 +235,7 @@ final class OnlyCheckedPhpdocTagsRuleTest extends RuleTestCase
     {
         $container = self::getContainer();
 
-        return new OnlyCheckedPhpdocTagsRule($container->getByType(Lexer::class), $container->getByType(PhpDocParser::class));
+        return new NoPhpdocTagsThatPhpstanDoesNotVerifyRule($container->getByType(Lexer::class), $container->getByType(PhpDocParser::class));
     }
 
     private static function notAllowedOnAClosure(string $tag): string

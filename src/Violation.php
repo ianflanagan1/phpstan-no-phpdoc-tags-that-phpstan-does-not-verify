@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace IanFlanagan\PhpstanRules\OnlyCheckedPhpdocTags;
+namespace IanFlanagan\PhpstanRules\NoPhpdocTagsThatPhpstanDoesNotVerify;
 
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocTagNode;
 
@@ -69,7 +69,7 @@ enum Violation
 
     public function identifier(): string
     {
-        return 'onlyCheckedPhpdocTags.' . match ($this) {
+        return 'noPhpdocTagsThatPhpstanDoesNotVerify.' . match ($this) {
             self::StatementVar => 'varOnStatement',
             self::Assert => 'assertTag',
             self::SelfOut => 'selfOutTag',
