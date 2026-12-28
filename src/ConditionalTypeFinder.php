@@ -25,7 +25,8 @@ final class ConditionalTypeFinder implements NodeVisitor
     public static function hasOne(Node $node): bool
     {
         $finder = new self();
-        new NodeTraverser([$finder])->traverse([$node]);
+        $traverser = new NodeTraverser([$finder]);
+        $traverser->traverse([$node]);
 
         return $finder->found;
     }

@@ -27,8 +27,9 @@ final readonly class DocComments
     public static function in(array $nodes): array
     {
         $placed = [];
+        $finder = new NodeFinder();
 
-        foreach (new NodeFinder()->find($nodes, static fn (Node $node): bool => true) as $node) {
+        foreach ($finder->find($nodes, static fn (Node $node): bool => true) as $node) {
             foreach ($node->getComments() as $comment) {
                 if ($comment instanceof Doc && ! array_key_exists($comment->getStartFilePos(), $placed)) {
                     $placed[$comment->getStartFilePos()] = PlacedComment::of($comment->getText(), $comment->getStartLine(), Place::of($node));
